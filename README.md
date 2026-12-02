@@ -6,6 +6,7 @@
   <a href="https://github.com/iachimciucprojects-netizen?tab=repositories"><img src="https://img.shields.io/github/stars/iachimciucprojects-netizen?affiliations=OWNER&amp;style=for-the-badge&amp;logo=github&amp;label=Repo%20stars&amp;labelColor=192433&amp;color=356188" alt="Total stars earned by my public GitHub repositories"></a>
   <a href="https://github.com/iachimciucprojects-netizen?tab=followers"><img src="https://img.shields.io/github/followers/iachimciucprojects-netizen?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;labelColor=192433&amp;color=366989" alt="GitHub followers"></a>
   <a href="https://github.com/iachimciucprojects-netizen/AirMove#quick-start"><img src="https://img.shields.io/badge/Air%20Move-Try%20it-397768?style=for-the-badge&amp;labelColor=192433" alt="Air Move quick start"></a>
+  <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=iachimciucprojects-netizen&amp;style=for-the-badge&amp;label=Profile+views&amp;color=65558c" alt="Profile views (not unique visitors)"></a>
 </p>
 
 <p align="center">
