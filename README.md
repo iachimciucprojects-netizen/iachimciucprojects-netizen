@@ -1,11 +1,16 @@
 <p align="center">
-  <a href="https://github.com/iachimciucprojects-netizen/WristEyes/releases/latest">
-    <img src="assets/wear-os-profile.svg" width="960" alt="Bogdan Iachimciuc builds open-source tools for Wear OS. Featured: WristEyes, home of Vi, a TicWatch assistant.">
-  </a>
+  <img src="assets/wear-os-profile.svg" width="960" alt="WristEyes × Air Move: open-source Wear OS tools for a watch assistant and an air mouse.">
+</p>
+
+<p align="center">
+  <a href="https://github.com/iachimciucprojects-netizen?tab=repositories"><img src="https://img.shields.io/github/stars/iachimciucprojects-netizen?affiliations=OWNER&amp;style=for-the-badge&amp;logo=github&amp;label=Repo%20stars&amp;labelColor=192433&amp;color=356188" alt="Total stars earned by my public GitHub repositories"></a>
+  <a href="https://github.com/iachimciucprojects-netizen?tab=followers"><img src="https://img.shields.io/github/followers/iachimciucprojects-netizen?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;labelColor=192433&amp;color=366989" alt="GitHub followers"></a>
+  <a href="https://github.com/iachimciucprojects-netizen/AirMove#quick-start"><img src="https://img.shields.io/badge/Air%20Move-Try%20it-397768?style=for-the-badge&amp;labelColor=192433" alt="Air Move quick start"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/iachimciucprojects-netizen/WristEyes/releases/latest"><strong>View WristEyes releases</strong></a>
+  · <a href="https://github.com/iachimciucprojects-netizen/AirMove">Explore Air Move</a>
   · <a href="https://iachimciucprojects-netizen.github.io/WearOS-Index/">Browse the WearOS Index</a>
   · <a href="https://md.linkedin.com/in/bogdan-iachimciuc">LinkedIn</a>
 </p>
@@ -22,7 +27,7 @@
 | --- | --- | --- |
 | [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes) | Vi lives here. A Wear OS app and local MCP server that connects watch sensors and notifications with scripts and AI tools. | [Releases](https://github.com/iachimciucprojects-netizen/WristEyes/releases) |
 | [WearOS Index](https://github.com/iachimciucprojects-netizen/WearOS-Index) | A community-maintained catalog of watches, apps, development resources, and compatibility findings. | [Live catalog](https://iachimciucprojects-netizen.github.io/WearOS-Index/) |
-| Virtual Wrist Mouse | An experiment in controlling a laptop with wrist gestures. | **In development** |
+| [Air Move](https://github.com/iachimciucprojects-netizen/AirMove) | Use a Wear OS watch as a Bluetooth air mouse and presentation remote. Tested on TicWatch Pro 5 and MacBook Pro. | [Build &amp; pair](https://github.com/iachimciucprojects-netizen/AirMove#quick-start) |
 
 ## Open-source contributions
 
@@ -30,11 +35,11 @@
 
 ## December on My Wrist
 
-A video series about building things for my TicWatch. **Day 1: I made eyes for my watch.** The code is in [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes).
+A video series about building things for my TicWatch. **Day 1: I made eyes for my watch.** The code is in [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes). The wrist mouse is now public as [Air Move](https://github.com/iachimciucprojects-netizen/AirMove).
 
 ## About me
 
-I’m the founder of Smart Digital Administration and an engineering team lead. I’ve worked in software since September 2018, across telecom, automation, performance testing, software quality, and technical support. I also build ordering and reservation tools for hospitality businesses.
+I’m Bogdan Iachimciuc, founder of Smart Digital Administration and an engineering team lead. I’ve worked in software since September 2018, across telecom, automation, performance testing, software quality, and technical support. I also build ordering and reservation tools for hospitality businesses.
 
 ## Tried something on your watch?
 
