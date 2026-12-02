@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/iachimciucprojects-netizen?tab=repositories"><img src="https://img.shields.io/github/stars/iachimciucprojects-netizen?affiliations=OWNER&amp;style=for-the-badge&amp;logo=github&amp;label=Repo%20stars&amp;labelColor=192433&amp;color=356188" alt="Total stars earned by my public GitHub repositories"></a>
   <a href="https://github.com/iachimciucprojects-netizen?tab=followers"><img src="https://img.shields.io/github/followers/iachimciucprojects-netizen?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;labelColor=192433&amp;color=366989" alt="GitHub followers"></a>
-  <a href="https://github.com/iachimciucprojects-netizen/AirMove#getting-started"><img src="https://img.shields.io/badge/Air%20Move-Try%20it-397768?style=for-the-badge&amp;labelColor=192433" alt="Air Move quick start"></a>
+  <a href="https://github.com/iachimciucprojects-netizen/AirMove#quick-start"><img src="https://img.shields.io/badge/Air%20Move-Try%20it-397768?style=for-the-badge&amp;labelColor=192433" alt="Air Move quick start"></a>
   <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=iachimciucprojects-netizen&amp;style=for-the-badge&amp;label=Profile+views&amp;color=65558c" alt="Profile views (not unique visitors)"></a>
 </p>
 
@@ -28,7 +28,7 @@
 | --- | --- | --- |
 | [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes) | Vi lives here: big glossy blue eyes that blink, look around and talk back. A Wear OS app and local MCP server that connects watch sensors and notifications with scripts and AI tools. | [Releases](https://github.com/iachimciucprojects-netizen/WristEyes/releases) |
 | [WearOS Index](https://github.com/iachimciucprojects-netizen/WearOS-Index) | A community-maintained catalog of watches, apps, development resources, and compatibility findings. | [Live catalog](https://iachimciucprojects-netizen.github.io/WearOS-Index/) |
-| [Air Move](https://github.com/iachimciucprojects-netizen/AirMove) | Use a Wear OS watch as a Bluetooth air mouse and presentation remote. Tested on TicWatch Pro 5 and MacBook Pro. | [Build &amp; pair](https://github.com/iachimciucprojects-netizen/AirMove#getting-started) |
+| [Air Move](https://github.com/iachimciucprojects-netizen/AirMove) | Use a Wear OS watch as a Bluetooth air mouse and presentation remote. Tested on TicWatch Pro 5 and MacBook Pro. | [Build &amp; pair](https://github.com/iachimciucprojects-netizen/AirMove#quick-start) |
 
 ## Open-source contributions
 
