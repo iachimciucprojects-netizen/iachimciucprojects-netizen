@@ -26,9 +26,9 @@
 
 | Project | What it does | Link / Status |
 | --- | --- | --- |
-| [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes) | Vi lives here: big glossy blue eyes that blink, look around and talk back. A Wear OS app and local MCP server that connects watch sensors and notifications with scripts and AI tools. | [Releases](https://github.com/iachimciucprojects-netizen/WristEyes/releases) |
+| [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes) | Vi lives here: big glossy blue eyes that blink, look around and talk back. A Wear OS app and local MCP server that connects watch sensors and notifications with scripts and AI tools. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/WristEyes/releases/latest) |
 | [WearOS Index](https://github.com/iachimciucprojects-netizen/WearOS-Index) | A community-maintained catalog of watches, apps, development resources, and compatibility findings. | [Live catalog](https://iachimciucprojects-netizen.github.io/WearOS-Index/) |
-| [Air Move](https://github.com/iachimciucprojects-netizen/AirMove) | Use a Wear OS watch as a Bluetooth air mouse and presentation remote. Tested on TicWatch Pro 5 and MacBook Pro. | [Build &amp; pair](https://github.com/iachimciucprojects-netizen/AirMove#quick-start) |
+| [Air Move](https://github.com/iachimciucprojects-netizen/AirMove) | Use a Wear OS watch as a Bluetooth air mouse and presentation remote. Tested on TicWatch Pro 5 and MacBook Pro. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/AirMove/releases/latest) |
 
 ## Open-source contributions
 
