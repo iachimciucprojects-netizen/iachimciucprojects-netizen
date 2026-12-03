@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/iachimciucprojects-netizen/WristEyes"><img src="assets/eyes-round.gif?v=5" width="130" alt="WristEyes: Vi's glossy blue eyes blink on the watch."></a>
+  <a href="https://github.com/iachimciucprojects-netizen/WristEyes"><img src="assets/wristeyes-round.gif" width="130" alt="WristEyes: Vi's glossy blue eyes blink on the watch."></a>
   &nbsp;&nbsp;
   <a href="https://github.com/iachimciucprojects-netizen/DropBuddy"><img src="https://raw.githubusercontent.com/iachimciucprojects-netizen/DropBuddy/main/assets/drop.png" width="130" alt="DropBuddy: a water drop with glossy blue eyes, half full."></a>
   &nbsp;&nbsp;
