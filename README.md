@@ -18,11 +18,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/iachimciucprojects-netizen/WristEyes"><img src="assets/eyes-round.gif" width="150" alt="WristEyes: Vi's glossy blue eyes blink on the watch."></a>
+  <a href="https://github.com/iachimciucprojects-netizen/WristEyes"><img src="assets/eyes-round.gif?v=2" width="130" alt="WristEyes: Vi's glossy blue eyes blink on the watch."></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/iachimciucprojects-netizen/DropBuddy"><img src="https://raw.githubusercontent.com/iachimciucprojects-netizen/DropBuddy/main/assets/drop.png" width="150" alt="DropBuddy: a water drop with glossy blue eyes, half full."></a>
+  <a href="https://github.com/iachimciucprojects-netizen/DropBuddy"><img src="https://raw.githubusercontent.com/iachimciucprojects-netizen/DropBuddy/main/assets/drop.png" width="130" alt="DropBuddy: a water drop with glossy blue eyes, half full."></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/iachimciucprojects-netizen/AirMove"><img src="assets/air-move.png" width="150" alt="Air Move: the white mouse in a purple ring, the watch is the mouse."></a>
+  <a href="https://github.com/iachimciucprojects-netizen/AirMove"><img src="assets/air-move.png" width="130" alt="Air Move: the white mouse in a purple ring, the watch is the mouse."></a>
   <br>
   <sub><b>WristEyes</b> — eyes &nbsp;·&nbsp; <b>DropBuddy</b> — water &nbsp;·&nbsp; <b>Air Move</b> — mouse</sub>
 </p>
