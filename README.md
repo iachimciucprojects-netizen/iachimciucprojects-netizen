@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/wear-os-profile.svg" width="960" alt="Eyes. Water. Mouse. WristEyes, DropBuddy and Air Move: three open-source Wear OS apps.">
+  <img src="assets/wear-os-profile.svg?v=3" width="960" alt="Eyes. Water. Mouse. WristEyes, DropBuddy and Air Move: three open-source Wear OS apps.">
 </p>
 
 <p align="center">
