@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/wear-os-profile.svg?v=6" width="960" alt="Eyes. Water. Mouse. WristEyes, DropBuddy and Air Move: three open-source Wear OS apps.">
+  <img src="assets/wear-os-profile.svg?v=7" width="960" alt="Eyes. Mouse. Water. Focus. WristEyes, Air Move, DropBuddy and FocusBuddy: four open-source Wear OS apps.">
 </p>
 
 <p align="center">
@@ -13,6 +13,7 @@
   <a href="https://github.com/iachimciucprojects-netizen/WristEyes/releases/latest"><strong>View WristEyes releases</strong></a>
   · <a href="https://github.com/iachimciucprojects-netizen/AirMove">Explore Air Move</a>
   · <a href="https://github.com/iachimciucprojects-netizen/DropBuddy">Meet DropBuddy</a>
+  · <a href="https://github.com/iachimciucprojects-netizen/FocusBuddy">Focus with FocusBuddy</a>
   · <a href="https://iachimciucprojects-netizen.github.io/WearOS-Index/">Browse the WearOS Index</a>
   · <a href="https://md.linkedin.com/in/bogdan-iachimciuc">LinkedIn</a>
 </p>
@@ -23,8 +24,10 @@
   <a href="https://github.com/iachimciucprojects-netizen/AirMove"><img src="assets/air-move.webp" width="130" alt="Air Move: the mouse turns from white to grey in an amber ring, the watch is the mouse."></a>
   &nbsp;&nbsp;
   <a href="https://github.com/iachimciucprojects-netizen/DropBuddy"><img src="assets/dropbuddy-drop.webp" width="130" alt="DropBuddy: a half-full water drop looks around with glossy amber eyes."></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/iachimciucprojects-netizen/FocusBuddy"><img src="assets/focusbuddy.webp" width="130" alt="FocusBuddy: focused amber eyes over a pomodoro countdown in an amber ring."></a>
   <br>
-  <sub><b>WristEyes</b> — eyes &nbsp;·&nbsp; <b>Air Move</b> — mouse &nbsp;·&nbsp; <b>DropBuddy</b> — water</sub>
+  <sub><b>WristEyes</b> — eyes &nbsp;·&nbsp; <b>Air Move</b> — mouse &nbsp;·&nbsp; <b>DropBuddy</b> — water &nbsp;·&nbsp; <b>FocusBuddy</b> — focus</sub>
 </p>
 
 ## Wear OS projects
@@ -35,6 +38,7 @@
 | [WearOS Index](https://github.com/iachimciucprojects-netizen/WearOS-Index) | A community-maintained catalog of watches, apps, development resources, and compatibility findings. | [Live catalog](https://iachimciucprojects-netizen.github.io/WearOS-Index/) |
 | [Air Move](https://github.com/iachimciucprojects-netizen/AirMove) | Use a Wear OS watch as a Bluetooth air mouse and presentation remote. Tested on TicWatch Pro 5 and MacBook Pro. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/AirMove/releases/latest) |
 | [DropBuddy](https://github.com/iachimciucprojects-netizen/DropBuddy) | A water reminder with a face: a glossy-eyed drop fills up as you drink. Daily goal from weight, height, age and date, with glasses spread between wake-up and bedtime. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/DropBuddy/releases/latest) |
+| [FocusBuddy](https://github.com/iachimciucprojects-netizen/FocusBuddy) | A pomodoro timer on the wrist instead of the phone: focused eyes, a ring that empties, a strong buzz when it's break time. 62 KB, no libraries. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/FocusBuddy/releases/latest) |
 
 ## Open-source contributions
 
@@ -42,7 +46,7 @@
 
 ## December on My Wrist
 
-A video series about building things for my TicWatch. **Day 1: I made eyes for my watch.** The code is in [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes). The wrist mouse is now public as [Air Move](https://github.com/iachimciucprojects-netizen/AirMove). New: [DropBuddy](https://github.com/iachimciucprojects-netizen/DropBuddy), a drop with eyes that reminds me to drink water.
+A video series about building things for my TicWatch. **Day 1: I made eyes for my watch.** The code is in [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes). The wrist mouse is now public as [Air Move](https://github.com/iachimciucprojects-netizen/AirMove). New: [DropBuddy](https://github.com/iachimciucprojects-netizen/DropBuddy), a drop with eyes that reminds me to drink water, and [FocusBuddy](https://github.com/iachimciucprojects-netizen/FocusBuddy), a pomodoro timer for people who get lost in their phone.
 
 ## About me
 

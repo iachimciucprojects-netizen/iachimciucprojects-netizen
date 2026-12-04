@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="294" viewBox="0 0 960 294" role="img" aria-labelledby="title desc">
-<title id="title">WristEyes · DropBuddy · Air Move · Wear OS / Open Source</title>
-<desc id="desc">Three open-source Wear OS apps: glossy eyes that talk back, a water drop that reminds you to drink, and a wrist air mouse.</desc>
+<title id="title">WristEyes · Air Move · DropBuddy · FocusBuddy · Wear OS / Open Source</title>
+<desc id="desc">Four open-source Wear OS apps: glossy eyes that talk back, a wrist air mouse, a water drop that reminds you to drink, and a pomodoro timer with focused eyes.</desc>
 <defs>
   <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1b1d16"/><stop offset=".55" stop-color="#121410"/><stop offset="1" stop-color="#0a0b08"/></linearGradient>
   <linearGradient id="rim" x2="1" y2="1"><stop stop-color="#8f9578"/><stop offset=".48" stop-color="#4a503e"/><stop offset="1" stop-color="#1a1c14"/></linearGradient>
@@ -16,7 +16,7 @@
 <g clip-path="url(#card)">
   <path d="M530 0H960V294H530Z" fill="url(#grid)"/>
 </g>
-  <g>
+  <g transform="translate(590,140) scale(0.76) translate(-612,-140)">
     <rect x="669" y="129" width="9" height="22" rx="3.5" fill="#4a503e" stroke="#8f9578"/>
     <circle cx="612" cy="140" r="62" fill="url(#rim)" stroke="#8f9578" stroke-width="1.2"/>
     <circle cx="612" cy="140" r="54" fill="#000000" stroke="#a3ad85"/>
@@ -27,7 +27,16 @@
     <ellipse cx="629" cy="140" rx="16" ry="19" fill="url(#sclera)"/>
     <g clip-path="url(#eb)"><circle cx="630.5" cy="140" r="12.9" fill="url(#iris)"/><circle cx="630.5" cy="140" r="5.7" fill="#0a0a08"/><circle cx="626.6" cy="135.3" r="2.8" fill="#fff"/><rect x="613" y="121" width="32" height="38" fill="url(#lid)"/></g>
   </g>
-  <g>
+  <g transform="translate(690,140) scale(0.76) translate(-876,-140)">
+    <rect x="933" y="129" width="9" height="22" rx="3.5" fill="#4a503e" stroke="#8f9578"/>
+    <circle cx="876" cy="140" r="62" fill="url(#rim)" stroke="#8f9578" stroke-width="1.2"/>
+    <circle cx="876" cy="140" r="54" fill="#000000" stroke="#a3ad85"/>
+    <circle cx="876" cy="140" r="47" fill="none" stroke="#e8a54b" stroke-width="4"/>
+    <rect x="859" y="112" width="34" height="56" rx="17" fill="url(#mouse)"/>
+    <rect x="873" y="120" width="6" height="12" rx="3" fill="#15161c"/>
+    <path d="M876,106 v6" stroke="#cfd3db" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(790,140) scale(0.76) translate(-744,-140)">
     <rect x="801" y="129" width="9" height="22" rx="3.5" fill="#4a503e" stroke="#8f9578"/>
     <circle cx="744" cy="140" r="62" fill="url(#rim)" stroke="#8f9578" stroke-width="1.2"/>
     <circle cx="744" cy="140" r="54" fill="#000000" stroke="#a3ad85"/>
@@ -44,23 +53,29 @@
     <g clip-path="url(#db)"><circle cx="754.5" cy="139" r="6.1" fill="url(#iris)"/><circle cx="754.5" cy="139" r="2.7" fill="#0a0a08"/><circle cx="752.7" cy="136.8" r="1.3" fill="#fff"/><rect x="745.5" y="130" width="15.0" height="18" fill="url(#lid)"/></g>
     <path d="M739,154 q5,5 10,0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
   </g>
-  <g>
-    <rect x="933" y="129" width="9" height="22" rx="3.5" fill="#4a503e" stroke="#8f9578"/>
-    <circle cx="876" cy="140" r="62" fill="url(#rim)" stroke="#8f9578" stroke-width="1.2"/>
-    <circle cx="876" cy="140" r="54" fill="#000000" stroke="#a3ad85"/>
-    <circle cx="876" cy="140" r="47" fill="none" stroke="#e8a54b" stroke-width="4"/>
-    <rect x="859" y="112" width="34" height="56" rx="17" fill="url(#mouse)"/>
-    <rect x="873" y="120" width="6" height="12" rx="3" fill="#15161c"/>
-    <path d="M876,106 v6" stroke="#cfd3db" stroke-width="1.6" stroke-linecap="round"/>
+  <g transform="translate(890,140) scale(0.76) translate(-612,-140)">
+    <rect x="669" y="129" width="9" height="22" rx="3.5" fill="#4a503e" stroke="#8f9578"/>
+    <circle cx="612" cy="140" r="62" fill="url(#rim)" stroke="#8f9578" stroke-width="1.2"/>
+    <circle cx="612" cy="140" r="54" fill="#000000" stroke="#a3ad85"/>
+    <circle cx="612" cy="140" r="47" fill="none" stroke="#e8a54b" stroke-width="4" stroke-linecap="round" stroke-dasharray="221 400" transform="rotate(-90 612 140)"/>
+    <g transform="translate(0,-9)">
+    <clipPath id="fa"><ellipse cx="595" cy="140" rx="16" ry="19"/></clipPath>
+    <ellipse cx="595" cy="140" rx="16" ry="19" fill="url(#sclera)"/>
+    <g clip-path="url(#fa)"><circle cx="596.5" cy="140" r="12.9" fill="url(#iris)"/><circle cx="596.5" cy="140" r="5.7" fill="#0a0a08"/><circle cx="592.6" cy="135.3" r="2.8" fill="#fff"/><rect x="579" y="121" width="32" height="38" fill="url(#lid)"/></g>
+    <clipPath id="fb"><ellipse cx="629" cy="140" rx="16" ry="19"/></clipPath>
+    <ellipse cx="629" cy="140" rx="16" ry="19" fill="url(#sclera)"/>
+    <g clip-path="url(#fb)"><circle cx="630.5" cy="140" r="12.9" fill="url(#iris)"/><circle cx="630.5" cy="140" r="5.7" fill="#0a0a08"/><circle cx="626.6" cy="135.3" r="2.8" fill="#fff"/><rect x="613" y="121" width="32" height="38" fill="url(#lid)"/></g>
+    </g>
+    <text x="612" y="166" text-anchor="middle" fill="#eeebdd" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700">25:00</text>
   </g>
-<g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"><text x="612" y="232" text-anchor="middle" fill="#eeebdd" font-size="15" font-weight="700">WristEyes</text><text x="744" y="232" text-anchor="middle" fill="#eeebdd" font-size="15" font-weight="700">DropBuddy</text><text x="876" y="232" text-anchor="middle" fill="#eeebdd" font-size="15" font-weight="700">Air Move</text><text x="612" y="252" text-anchor="middle" fill="#a3ad85" font-size="12">eyes</text><text x="744" y="252" text-anchor="middle" fill="#a3ad85" font-size="12">water</text><text x="876" y="252" text-anchor="middle" fill="#a3ad85" font-size="12">mouse</text></g>
+<g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"><text x="590" y="210" text-anchor="middle" fill="#eeebdd" font-size="14" font-weight="700">WristEyes</text><text x="590" y="229" text-anchor="middle" fill="#a3ad85" font-size="12">eyes</text><text x="690" y="210" text-anchor="middle" fill="#eeebdd" font-size="14" font-weight="700">Air Move</text><text x="690" y="229" text-anchor="middle" fill="#a3ad85" font-size="12">mouse</text><text x="790" y="210" text-anchor="middle" fill="#eeebdd" font-size="14" font-weight="700">DropBuddy</text><text x="790" y="229" text-anchor="middle" fill="#a3ad85" font-size="12">water</text><text x="890" y="210" text-anchor="middle" fill="#eeebdd" font-size="14" font-weight="700">FocusBuddy</text><text x="890" y="229" text-anchor="middle" fill="#a3ad85" font-size="12">focus</text></g>
 <rect x="41" y="31" width="200" height="29" rx="14.5" fill="#23261d" stroke="#4a503e"/>
 <circle cx="58" cy="45.5" r="3.4" fill="#e8a54b"/>
 <text x="72" y="50" fill="#eeebdd" font-family="monospace" font-size="12" font-weight="700" letter-spacing=".75">WEAR OS / OPEN SOURCE</text>
 <g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
-  <text x="40" y="115" fill="#f6f3e8" font-size="47" font-weight="700">Eyes. Water. Mouse.</text>
-  <text x="42" y="153" fill="#eeebdd" font-size="22">Three ways to put your watch to work.</text>
-  <text x="42" y="207" fill="#f6f3e8" font-size="21" font-weight="700">Meet Vi. Drink water. Move the cursor.</text>
-  <text x="42" y="238" fill="#c9cdb5" font-size="18">WristEyes · DropBuddy · Air Move</text>
+  <text x="40" y="115" fill="#f6f3e8" font-size="31" font-weight="700">Eyes. Mouse. Water. Focus.</text>
+  <text x="42" y="153" fill="#eeebdd" font-size="22">Four ways to put your watch to work.</text>
+  <text x="42" y="207" fill="#f6f3e8" font-size="16" font-weight="700">Meet Vi. Move the cursor. Drink water. Focus.</text>
+  <text x="42" y="238" fill="#c9cdb5" font-size="17">WristEyes · Air Move · DropBuddy · FocusBuddy</text>
 </g>
 </svg>
