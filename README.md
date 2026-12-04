@@ -1,3 +1,5 @@
+<p align="center"><strong>English</strong> · <a href="https://github.com/iachimciucprojects-netizen/iachimciucprojects-netizen/blob/main/README.ru.md">Русский</a></p>
+
 <p align="center">
   <img src="assets/wear-os-profile.svg?v=7" width="960" alt="Eyes. Mouse. Water. Focus. WristEyes, Air Move, DropBuddy and FocusBuddy: four open-source Wear OS apps.">
 </p>
