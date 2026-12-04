@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/wear-os-profile.svg?v=5" width="960" alt="Eyes. Water. Mouse. WristEyes, DropBuddy and Air Move: three open-source Wear OS apps.">
+  <img src="assets/wear-os-profile.svg?v=6" width="960" alt="Eyes. Water. Mouse. WristEyes, DropBuddy and Air Move: three open-source Wear OS apps.">
 </p>
 
 <p align="center">
-  <a href="https://github.com/iachimciucprojects-netizen?tab=repositories"><img src="https://img.shields.io/github/stars/iachimciucprojects-netizen?affiliations=OWNER&amp;style=for-the-badge&amp;logo=github&amp;label=Repo%20stars&amp;labelColor=192433&amp;color=356188" alt="Total stars earned by my public GitHub repositories"></a>
-  <a href="https://github.com/iachimciucprojects-netizen?tab=followers"><img src="https://img.shields.io/github/followers/iachimciucprojects-netizen?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;labelColor=192433&amp;color=366989" alt="GitHub followers"></a>
-  <a href="https://github.com/iachimciucprojects-netizen/AirMove#quick-start"><img src="https://img.shields.io/badge/Air%20Move-Try%20it-397768?style=for-the-badge&amp;labelColor=192433" alt="Air Move quick start"></a>
-  <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=iachimciucprojects-netizen&amp;style=for-the-badge&amp;label=Profile+views&amp;color=65558c" alt="Profile views (not unique visitors)"></a>
+  <a href="https://github.com/iachimciucprojects-netizen?tab=repositories"><img src="https://img.shields.io/github/stars/iachimciucprojects-netizen?affiliations=OWNER&amp;style=for-the-badge&amp;logo=github&amp;label=Repo%20stars&amp;labelColor=1A1C14&amp;color=E8A54B" alt="Total stars earned by my public GitHub repositories"></a>
+  <a href="https://github.com/iachimciucprojects-netizen?tab=followers"><img src="https://img.shields.io/github/followers/iachimciucprojects-netizen?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;labelColor=1A1C14&amp;color=A3AD85" alt="GitHub followers"></a>
+  <a href="https://github.com/iachimciucprojects-netizen/AirMove#quick-start"><img src="https://img.shields.io/badge/Air%20Move-Try%20it-C98A3A?style=for-the-badge&amp;labelColor=1A1C14" alt="Air Move quick start"></a>
+  <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=iachimciucprojects-netizen&amp;style=for-the-badge&amp;label=Profile+views&amp;color=8F9578" alt="Profile views (not unique visitors)"></a>
 </p>
 
 <p align="center">
@@ -18,11 +18,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/iachimciucprojects-netizen/WristEyes"><img src="assets/wristeyes-round.gif" width="130" alt="WristEyes: Vi's glossy blue eyes blink on the watch."></a>
+  <a href="https://github.com/iachimciucprojects-netizen/WristEyes"><img src="assets/wristeyes-amber.gif" width="130" alt="WristEyes: Vi's glossy amber eyes blink on the watch."></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/iachimciucprojects-netizen/DropBuddy"><img src="https://raw.githubusercontent.com/iachimciucprojects-netizen/DropBuddy/main/assets/drop.png" width="130" alt="DropBuddy: a water drop with glossy blue eyes, half full."></a>
+  <a href="https://github.com/iachimciucprojects-netizen/DropBuddy"><img src="https://raw.githubusercontent.com/iachimciucprojects-netizen/DropBuddy/main/assets/drop.png?v=2" width="130" alt="DropBuddy: a water drop with glossy amber eyes, half full."></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/iachimciucprojects-netizen/AirMove"><img src="assets/air-move.png?v=5" width="130" alt="Air Move: the white mouse in a purple ring, the watch is the mouse."></a>
+  <a href="https://github.com/iachimciucprojects-netizen/AirMove"><img src="assets/air-move.png?v=6" width="130" alt="Air Move: the white mouse in an amber ring, the watch is the mouse."></a>
   <br>
   <sub><b>WristEyes</b> — eyes &nbsp;·&nbsp; <b>DropBuddy</b> — water &nbsp;·&nbsp; <b>Air Move</b> — mouse</sub>
 </p>
@@ -31,7 +31,7 @@
 
 | Project | What it does | Link / Status |
 | --- | --- | --- |
-| [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes) | Vi lives here: big glossy blue eyes that blink, look around and talk back. A Wear OS app and local MCP server that connects watch sensors and notifications with scripts and AI tools. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/WristEyes/releases/latest) |
+| [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes) | Vi lives here: big glossy amber eyes that blink, look around and talk back. A Wear OS app and local MCP server that connects watch sensors and notifications with scripts and AI tools. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/WristEyes/releases/latest) |
 | [WearOS Index](https://github.com/iachimciucprojects-netizen/WearOS-Index) | A community-maintained catalog of watches, apps, development resources, and compatibility findings. | [Live catalog](https://iachimciucprojects-netizen.github.io/WearOS-Index/) |
 | [Air Move](https://github.com/iachimciucprojects-netizen/AirMove) | Use a Wear OS watch as a Bluetooth air mouse and presentation remote. Tested on TicWatch Pro 5 and MacBook Pro. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/AirMove/releases/latest) |
 | [DropBuddy](https://github.com/iachimciucprojects-netizen/DropBuddy) | A water reminder with a face: a glossy-eyed drop fills up as you drink. Daily goal from weight, height, age and date, with glasses spread between wake-up and bedtime. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/DropBuddy/releases/latest) |
