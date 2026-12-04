@@ -20,9 +20,9 @@
 <p align="center">
   <a href="https://github.com/iachimciucprojects-netizen/WristEyes"><img src="assets/wristeyes-eyes.webp" width="130" alt="WristEyes: Vi's glossy amber eyes blink on the watch."></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/iachimciucprojects-netizen/AirMove"><img src="assets/air-move.png?v=6" width="130" alt="Air Move: the white mouse in an amber ring, the watch is the mouse."></a>
+  <a href="https://github.com/iachimciucprojects-netizen/AirMove"><img src="assets/air-move.webp" width="130" alt="Air Move: the mouse turns from white to grey in an amber ring, the watch is the mouse."></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/iachimciucprojects-netizen/DropBuddy"><img src="https://raw.githubusercontent.com/iachimciucprojects-netizen/DropBuddy/main/assets/drop.png?v=2" width="130" alt="DropBuddy: a water drop with glossy amber eyes, half full."></a>
+  <a href="https://github.com/iachimciucprojects-netizen/DropBuddy"><img src="assets/dropbuddy-drop.webp" width="130" alt="DropBuddy: a half-full water drop looks around with glossy amber eyes."></a>
   <br>
   <sub><b>WristEyes</b> — eyes &nbsp;·&nbsp; <b>Air Move</b> — mouse &nbsp;·&nbsp; <b>DropBuddy</b> — water</sub>
 </p>
