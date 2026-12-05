@@ -41,6 +41,7 @@
 | [Air Move](https://github.com/iachimciucprojects-netizen/AirMove) | Use a Wear OS watch as a Bluetooth air mouse, media remote and button deck: music, slides and app switching. Tested on TicWatch Pro 5 and MacBook Pro. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/AirMove/releases/latest) |
 | [DropBuddy](https://github.com/iachimciucprojects-netizen/DropBuddy) | A water reminder with a face: a glossy-eyed drop fills up as you drink. Daily goal from weight, height, age and date, with glasses spread between wake-up and bedtime. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/DropBuddy/releases/latest) |
 | [FocusBuddy](https://github.com/iachimciucprojects-netizen/FocusBuddy) | A pomodoro timer on the wrist instead of the phone: focused eyes, a ring that empties, a strong buzz when it's break time. 62 KB, no libraries. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/FocusBuddy/releases/latest) |
+| [AgentBuddy](https://github.com/iachimciucprojects-netizen/AgentBuddy) | Answer Claude Code and Codex from the wrist: every chat's "allow this command?" shows up on the watch, risky ones need a hold, and a Готово screen tells you when an agent is done. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/AgentBuddy/releases/latest) |
 
 ## Open-source contributions
 
@@ -48,7 +49,7 @@
 
 ## December on My Wrist
 
-A video series about building things for my TicWatch. **Day 1: I made eyes for my watch.** The code is in [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes). The wrist mouse is now public as [Air Move](https://github.com/iachimciucprojects-netizen/AirMove). New: [DropBuddy](https://github.com/iachimciucprojects-netizen/DropBuddy), a drop with eyes that reminds me to drink water, and [FocusBuddy](https://github.com/iachimciucprojects-netizen/FocusBuddy), a pomodoro timer for people who get lost in their phone.
+A video series about building things for my TicWatch. **Day 1: I made eyes for my watch.** The code is in [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes). The wrist mouse is now public as [Air Move](https://github.com/iachimciucprojects-netizen/AirMove). New: [DropBuddy](https://github.com/iachimciucprojects-netizen/DropBuddy), a drop with eyes that reminds me to drink water, and [FocusBuddy](https://github.com/iachimciucprojects-netizen/FocusBuddy), a pomodoro timer for people who get lost in their phone. Latest: [AgentBuddy](https://github.com/iachimciucprojects-netizen/AgentBuddy), Claude Code and Codex permission prompts on the watch.
 
 ## About me
 
