@@ -1,7 +1,7 @@
 <p align="center"><strong>English</strong> · <a href="https://github.com/iachimciucprojects-netizen/iachimciucprojects-netizen/blob/main/README.ru.md">Русский</a></p>
 
 <p align="center">
-  <img src="assets/wear-os-profile.svg?v=7" width="960" alt="Eyes. Mouse. Water. Focus. WristEyes, Air Move, DropBuddy and FocusBuddy: four open-source Wear OS apps.">
+  <img src="assets/wear-os-profile.svg?v=8" width="960" alt="Eyes. Mouse. Water. Focus. Agents. Doom. Music. Metal. Eight open-source Wear OS apps: WristEyes, Air Move, DropBuddy, FocusBuddy, AgentBuddy, WristDoom, WristTheremin and WristScanner.">
 </p>
 
 <p align="center">
@@ -16,6 +16,7 @@
   · <a href="https://github.com/iachimciucprojects-netizen/AirMove">Explore Air Move</a>
   · <a href="https://github.com/iachimciucprojects-netizen/DropBuddy">Meet DropBuddy</a>
   · <a href="https://github.com/iachimciucprojects-netizen/FocusBuddy">Focus with FocusBuddy</a>
+  · <a href="https://github.com/iachimciucprojects-netizen/WristScanner">Try WristScanner</a>
   · <a href="https://iachimciucprojects-netizen.github.io/WearOS-Index/">Browse the WearOS Index</a>
   · <a href="https://md.linkedin.com/in/bogdan-iachimciuc">LinkedIn</a>
 </p>
@@ -30,6 +31,16 @@
   <a href="https://github.com/iachimciucprojects-netizen/FocusBuddy"><img src="assets/focusbuddy.webp" width="130" alt="FocusBuddy: focused amber eyes over a pomodoro countdown in an amber ring."></a>
   <br>
   <sub><b>WristEyes</b> — eyes &nbsp;·&nbsp; <b>Air Move</b> — mouse &nbsp;·&nbsp; <b>DropBuddy</b> — water &nbsp;·&nbsp; <b>FocusBuddy</b> — focus</sub>
+  <br><br>
+  <a href="https://github.com/iachimciucprojects-netizen/AgentBuddy"><img src="assets/agentbuddy.webp" width="130" alt="AgentBuddy: a Claude request on the watch with No and Yes, then a risky command and Done."></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/iachimciucprojects-netizen/WristDoom"><img src="assets/wristdoom.webp" width="130" alt="WristDoom: Doom running on the round watch screen."></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/iachimciucprojects-netizen/WristTheremin"><img src="assets/wristtheremin.webp" width="130" alt="WristTheremin: the note follows the hand around an amber arc while the sound ring ripples."></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/iachimciucprojects-netizen/WristScanner"><img src="assets/wristscanner.webp" width="130" alt="WristScanner: the ring lights up from sage to red as the watch nears metal."></a>
+  <br>
+  <sub><b>AgentBuddy</b> — agents &nbsp;·&nbsp; <b>WristDoom</b> — doom &nbsp;·&nbsp; <b>WristTheremin</b> — music &nbsp;·&nbsp; <b>WristScanner</b> — metal</sub>
 </p>
 
 ## Wear OS projects
@@ -42,6 +53,9 @@
 | [DropBuddy](https://github.com/iachimciucprojects-netizen/DropBuddy) | A water reminder with a face: a glossy-eyed drop fills up as you drink. Daily goal from weight, height, age and date, with glasses spread between wake-up and bedtime. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/DropBuddy/releases/latest) |
 | [FocusBuddy](https://github.com/iachimciucprojects-netizen/FocusBuddy) | A pomodoro timer on the wrist instead of the phone: focused eyes, a ring that empties, a strong buzz when it's break time. 62 KB, no libraries. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/FocusBuddy/releases/latest) |
 | [AgentBuddy](https://github.com/iachimciucprojects-netizen/AgentBuddy) | Answer Claude Code and Codex from the wrist: every chat's "allow this command?" shows up on the watch, risky ones need a hold, and a Готово screen tells you when an agent is done. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/AgentBuddy/releases/latest) |
+| [WristDoom](https://github.com/iachimciucprojects-netizen/WristDoom) | The open-source Doom engine with Freedoom on a round watch: tilt to walk, crown to turn, tap to shoot, a buzz when you're hit. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/WristDoom/releases/latest) |
+| [WristTheremin](https://github.com/iachimciucprojects-netizen/WristTheremin) | Play music by moving your arm: raise the hand for a higher note, turn the wrist to play louder, the crown picks a scale so every move stays in tune. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/WristTheremin/releases/latest) |
+| [WristScanner](https://github.com/iachimciucprojects-netizen/WristScanner) | A metal and magnet detector from the watch's magnetometer: faster, higher beeps and wrist taps near steel and magnets. Calibrates itself from the turns of your wrist. | [⬇ Download APK](https://github.com/iachimciucprojects-netizen/WristScanner/releases/latest) |
 
 ## Open-source contributions
 
@@ -49,7 +63,7 @@
 
 ## December on My Wrist
 
-A video series about building things for my TicWatch. **Day 1: I made eyes for my watch.** The code is in [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes). The wrist mouse is now public as [Air Move](https://github.com/iachimciucprojects-netizen/AirMove). New: [DropBuddy](https://github.com/iachimciucprojects-netizen/DropBuddy), a drop with eyes that reminds me to drink water, and [FocusBuddy](https://github.com/iachimciucprojects-netizen/FocusBuddy), a pomodoro timer for people who get lost in their phone. Latest: [AgentBuddy](https://github.com/iachimciucprojects-netizen/AgentBuddy), Claude Code and Codex permission prompts on the watch.
+A video series about building things for my TicWatch. **Day 1: I made eyes for my watch.** The code is in [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes). The wrist mouse is now public as [Air Move](https://github.com/iachimciucprojects-netizen/AirMove). New: [DropBuddy](https://github.com/iachimciucprojects-netizen/DropBuddy), a drop with eyes that reminds me to drink water, and [FocusBuddy](https://github.com/iachimciucprojects-netizen/FocusBuddy), a pomodoro timer for people who get lost in their phone. Then [AgentBuddy](https://github.com/iachimciucprojects-netizen/AgentBuddy), Claude Code and Codex permission prompts on the watch, [WristDoom](https://github.com/iachimciucprojects-netizen/WristDoom), Doom on a round watch, and [WristTheremin](https://github.com/iachimciucprojects-netizen/WristTheremin), music from the movement of your arm. Latest, project 8: [WristScanner](https://github.com/iachimciucprojects-netizen/WristScanner), a metal detector on the wrist.
 
 ## About me
 

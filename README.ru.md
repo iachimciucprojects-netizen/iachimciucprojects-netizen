@@ -1,7 +1,7 @@
 <p align="center"><a href="https://github.com/iachimciucprojects-netizen">English</a> · <strong>Русский</strong></p>
 
 <p align="center">
-  <img src="assets/wear-os-profile.svg?v=7" width="960" alt="Четыре приложения для Wear OS: WristEyes, Air Move, DropBuddy и FocusBuddy.">
+  <img src="assets/wear-os-profile.svg?v=8" width="960" alt="Восемь открытых приложений для Wear OS: WristEyes, Air Move, DropBuddy, FocusBuddy, AgentBuddy, WristDoom, WristTheremin и WristScanner.">
 </p>
 
 <p align="center">
@@ -21,6 +21,16 @@
   <a href="https://github.com/iachimciucprojects-netizen/FocusBuddy/blob/main/README.ru.md"><img src="assets/focusbuddy.webp" width="130" alt=""></a>
   <br>
   <sub><b>WristEyes</b> — глаза &nbsp;·&nbsp; <b>Air Move</b> — мышь &nbsp;·&nbsp; <b>DropBuddy</b> — вода &nbsp;·&nbsp; <b>FocusBuddy</b> — фокус</sub>
+  <br><br>
+  <a href="https://github.com/iachimciucprojects-netizen/AgentBuddy"><img src="assets/agentbuddy.webp" width="130" alt=""></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/iachimciucprojects-netizen/WristDoom"><img src="assets/wristdoom.webp" width="130" alt=""></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/iachimciucprojects-netizen/WristTheremin"><img src="assets/wristtheremin.webp" width="130" alt=""></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/iachimciucprojects-netizen/WristScanner"><img src="assets/wristscanner.webp" width="130" alt=""></a>
+  <br>
+  <sub><b>AgentBuddy</b> — агенты &nbsp;·&nbsp; <b>WristDoom</b> — Doom &nbsp;·&nbsp; <b>WristTheremin</b> — музыка &nbsp;·&nbsp; <b>WristScanner</b> — металл</sub>
 </p>
 
 # Богдан Якимчук
@@ -33,11 +43,15 @@
 - **[Air Move](https://github.com/iachimciucprojects-netizen/AirMove/blob/main/README.ru.md)**: часы вместо Bluetooth-мыши и пульта для музыки и презентаций. На компьютер ничего устанавливать не нужно. [Скачать APK](https://github.com/iachimciucprojects-netizen/AirMove/releases/latest)
 - **[DropBuddy](https://github.com/iachimciucprojects-netizen/DropBuddy/blob/main/README.ru.md)**: капля с глазами напоминает пить воду и отмечает выпитые стаканы. [Скачать APK](https://github.com/iachimciucprojects-netizen/DropBuddy/releases/latest)
 - **[FocusBuddy](https://github.com/iachimciucprojects-netizen/FocusBuddy/blob/main/README.ru.md)**: таймер Pomodoro на запястье. Часы сами напомнят о перерыве вибрацией. [Скачать APK](https://github.com/iachimciucprojects-netizen/FocusBuddy/releases/latest)
+- **[AgentBuddy](https://github.com/iachimciucprojects-netizen/AgentBuddy)**: запросы Claude Code и Codex «разрешить команду?» прямо на часах. Опасные нужно удерживать, а экран «Готово» скажет, когда агент закончил. [Скачать APK](https://github.com/iachimciucprojects-netizen/AgentBuddy/releases/latest)
+- **[WristDoom](https://github.com/iachimciucprojects-netizen/WristDoom)**: открытый движок Doom с Freedoom на круглом экране. Наклон — идти, колёсико — поворот, тап — выстрел, вибрация при попадании. [Скачать APK](https://github.com/iachimciucprojects-netizen/WristDoom/releases/latest)
+- **[WristTheremin](https://github.com/iachimciucprojects-netizen/WristTheremin)**: терменвокс на часах. Выше рука — выше нота, поворот кисти — громче, колёсико выбирает лад, и любое движение звучит в тон. [Скачать APK](https://github.com/iachimciucprojects-netizen/WristTheremin/releases/latest)
+- **[WristScanner](https://github.com/iachimciucprojects-netizen/WristScanner)**: металлоискатель на запястье. Возле стали и магнитов часы пищат всё чаще и вибрируют, а калибруются сами по поворотам кисти. [Скачать APK](https://github.com/iachimciucprojects-netizen/WristScanner/releases/latest)
 - **[WearOS Index](https://github.com/iachimciucprojects-netizen/WearOS-Index/blob/main/README.ru.md)**: каталог часов, приложений и результатов проверок совместимости. [Открыть каталог](https://iachimciucprojects-netizen.github.io/WearOS-Index/)
 
 ## Декабрь на запястье
 
-Снимаю, как делаю приложения для своих TicWatch. Первый выпуск: часы моргнули. Потом появились мышь на запястье, капля, которая напоминает пить воду, и таймер, ради которого не надо брать телефон.
+Снимаю, как делаю приложения для своих TicWatch. Первый выпуск: часы моргнули. Потом появились мышь на запястье, капля, которая напоминает пить воду, таймер, ради которого не надо брать телефон, ответы ИИ-агентам с часов, Doom, терменвокс и восьмой проект — металлоискатель.
 
 ## Вклад в открытый код
 
