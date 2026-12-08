@@ -1,7 +1,7 @@
 <p align="center"><strong>English</strong> · <a href="https://github.com/iachimciucprojects-netizen/iachimciucprojects-netizen/blob/main/README.ru.md">Русский</a></p>
 
 <p align="center">
-  <img src="assets/wear-os-profile.svg?v=8" width="960" alt="Eyes. Mouse. Water. Focus. Agents. Doom. Music. Metal. Eight open-source Wear OS apps: WristEyes, Air Move, DropBuddy, FocusBuddy, AgentBuddy, WristDoom, WristTheremin and WristScanner.">
+  <img src="assets/wear-os-profile-8.svg" width="960" alt="Eyes. Mouse. Water. Focus. Agents. Doom. Music. Metal. Eight open-source Wear OS apps: WristEyes, Air Move, DropBuddy, FocusBuddy, AgentBuddy, WristDoom, WristTheremin and WristScanner.">
 </p>
 
 <p align="center">
