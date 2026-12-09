@@ -1,7 +1,7 @@
 <p align="center"><a href="https://github.com/iachimciucprojects-netizen">English</a> · <strong>Русский</strong></p>
 
 <p align="center">
-  <img src="assets/wear-os-profile-8.svg" width="960" alt="Восемь открытых приложений для Wear OS: WristEyes, Air Move, DropBuddy, FocusBuddy, AgentBuddy, WristDoom, WristTheremin и WristScanner.">
+  <img src="assets/wear-os-profile-9.svg" width="960" alt="Девять открытых приложений для Wear OS: WristEyes, Air Move, DropBuddy, FocusBuddy, AgentBuddy, WristDoom, WristTheremin, WristScanner и WristPunch.">
 </p>
 
 <p align="center">
@@ -17,20 +17,24 @@
   <a href="https://github.com/iachimciucprojects-netizen/AirMove/blob/main/README.ru.md"><img src="assets/air-move.webp" width="130" alt=""></a>
   &nbsp;&nbsp;
   <a href="https://github.com/iachimciucprojects-netizen/DropBuddy/blob/main/README.ru.md"><img src="assets/dropbuddy-drop.webp" width="130" alt=""></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/iachimciucprojects-netizen/FocusBuddy/blob/main/README.ru.md"><img src="assets/focusbuddy.webp" width="130" alt=""></a>
   <br>
-  <sub><b>WristEyes</b> — глаза &nbsp;·&nbsp; <b>Air Move</b> — мышь &nbsp;·&nbsp; <b>DropBuddy</b> — вода &nbsp;·&nbsp; <b>FocusBuddy</b> — фокус</sub>
+  <sub><b>WristEyes</b> — глаза &nbsp;·&nbsp; <b>Air Move</b> — мышь &nbsp;·&nbsp; <b>DropBuddy</b> — вода</sub>
   <br><br>
+  <a href="https://github.com/iachimciucprojects-netizen/FocusBuddy/blob/main/README.ru.md"><img src="assets/focusbuddy.webp" width="130" alt=""></a>
+  &nbsp;&nbsp;
   <a href="https://github.com/iachimciucprojects-netizen/AgentBuddy"><img src="assets/agentbuddy.webp" width="130" alt=""></a>
   &nbsp;&nbsp;
   <a href="https://github.com/iachimciucprojects-netizen/WristDoom"><img src="assets/wristdoom.webp" width="130" alt=""></a>
-  &nbsp;&nbsp;
+  <br>
+  <sub><b>FocusBuddy</b> — фокус &nbsp;·&nbsp; <b>AgentBuddy</b> — агенты &nbsp;·&nbsp; <b>WristDoom</b> — Doom</sub>
+  <br><br>
   <a href="https://github.com/iachimciucprojects-netizen/WristTheremin"><img src="assets/wristtheremin.webp" width="130" alt=""></a>
   &nbsp;&nbsp;
   <a href="https://github.com/iachimciucprojects-netizen/WristScanner"><img src="assets/wristscanner.webp" width="130" alt=""></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/iachimciucprojects-netizen/WristPunch"><img src="assets/wristpunch.webp" width="130" alt=""></a>
   <br>
-  <sub><b>AgentBuddy</b> — агенты &nbsp;·&nbsp; <b>WristDoom</b> — Doom &nbsp;·&nbsp; <b>WristTheremin</b> — музыка &nbsp;·&nbsp; <b>WristScanner</b> — металл</sub>
+  <sub><b>WristTheremin</b> — музыка &nbsp;·&nbsp; <b>WristScanner</b> — металл &nbsp;·&nbsp; <b>WristPunch</b> — удар</sub>
 </p>
 
 # Богдан Якимчук
@@ -47,11 +51,12 @@
 - **[WristDoom](https://github.com/iachimciucprojects-netizen/WristDoom)**: открытый движок Doom с Freedoom на круглом экране. Наклон — идти, колёсико — поворот, тап — выстрел, вибрация при попадании. [Скачать APK](https://github.com/iachimciucprojects-netizen/WristDoom/releases/latest)
 - **[WristTheremin](https://github.com/iachimciucprojects-netizen/WristTheremin)**: терменвокс на часах. Выше рука — выше нота, поворот кисти — громче, колёсико выбирает лад, и любое движение звучит в тон. [Скачать APK](https://github.com/iachimciucprojects-netizen/WristTheremin/releases/latest)
 - **[WristScanner](https://github.com/iachimciucprojects-netizen/WristScanner)**: металлоискатель на запястье. Возле стали и магнитов часы пищат всё чаще и вибрируют, а калибруются сами по поворотам кисти. [Скачать APK](https://github.com/iachimciucprojects-netizen/WristScanner/releases/latest)
+- **[WristPunch](https://github.com/iachimciucprojects-netizen/WristPunch)**: измеритель силы удара. Часы показывают скорость кулака в км/ч, время реакции и сколько ударов ты успеешь за 10 секунд. [Скачать APK](https://github.com/iachimciucprojects-netizen/WristPunch/releases/latest)
 - **[WearOS Index](https://github.com/iachimciucprojects-netizen/WearOS-Index/blob/main/README.ru.md)**: каталог часов, приложений и результатов проверок совместимости. [Открыть каталог](https://iachimciucprojects-netizen.github.io/WearOS-Index/)
 
 ## Декабрь на запястье
 
-Снимаю, как делаю приложения для своих TicWatch. Первый выпуск: часы моргнули. Потом появились мышь на запястье, капля, которая напоминает пить воду, таймер, ради которого не надо брать телефон, ответы ИИ-агентам с часов, Doom, терменвокс и восьмой проект — металлоискатель.
+Снимаю, как делаю приложения для своих TicWatch. Первый выпуск: часы моргнули. Потом появились мышь на запястье, капля, которая напоминает пить воду, таймер, ради которого не надо брать телефон, ответы ИИ-агентам с часов, Doom, терменвокс, металлоискатель и девятый проект — измеритель силы удара.
 
 ## Вклад в открытый код
 
