@@ -52,11 +52,14 @@
 - **[WristTheremin](https://github.com/iachimciucprojects-netizen/WristTheremin)**: терменвокс на часах. Выше рука — выше нота, поворот кисти — громче, колёсико выбирает лад, и любое движение звучит в тон. [Скачать APK](https://github.com/iachimciucprojects-netizen/WristTheremin/releases/latest)
 - **[WristScanner](https://github.com/iachimciucprojects-netizen/WristScanner)**: металлоискатель на запястье. Возле стали и магнитов часы пищат всё чаще и вибрируют, а калибруются сами по поворотам кисти. [Скачать APK](https://github.com/iachimciucprojects-netizen/WristScanner/releases/latest)
 - **[WristPunch](https://github.com/iachimciucprojects-netizen/WristPunch)**: измеритель силы удара. Часы показывают скорость кулака в км/ч, время реакции и сколько ударов ты успеешь за 10 секунд. [Скачать APK](https://github.com/iachimciucprojects-netizen/WristPunch/releases/latest)
+- **[TicWatch Pro 5 Root](https://github.com/iachimciucprojects-netizen/TicWatch-Pro5-Root)**: как я получил рут на своих часах — полный пошаговый гайд: самодельный дата-кабель с распиновкой, разблокировка загрузчика, патч Magisk 32-битными бинарниками и восстановление. [Читать гайд](https://github.com/iachimciucprojects-netizen/TicWatch-Pro5-Root)
+- **[Паровозик и Автобус](https://github.com/iachimciucprojects-netizen/Paravozik)**: игра для малыша на запястье — паровозик или автобус едет, пока ребёнок идёт, и останавливается, когда стоишь. Отсчёт голосом, цвета и цифры. Сделал для сына. [Исходники](https://github.com/iachimciucprojects-netizen/Paravozik)
+- **[Датчики](https://github.com/iachimciucprojects-netizen/WristSensors)**: живой дашборд всех сенсоров часов — страница на каждый датчик с наглядной анимацией: шарик катится от наклона, роза компаса, ЭКГ для пульса. Листается короной. [Исходники](https://github.com/iachimciucprojects-netizen/WristSensors)
 - **[WearOS Index](https://github.com/iachimciucprojects-netizen/WearOS-Index/blob/main/README.ru.md)**: каталог часов, приложений и результатов проверок совместимости. [Открыть каталог](https://iachimciucprojects-netizen.github.io/WearOS-Index/)
 
 ## Декабрь на запястье
 
-Снимаю, как делаю приложения для своих TicWatch. Первый выпуск: часы моргнули. Потом появились мышь на запястье, капля, которая напоминает пить воду, таймер, ради которого не надо брать телефон, ответы ИИ-агентам с часов, Doom, терменвокс, металлоискатель и девятый проект — измеритель силы удара.
+Снимаю, как делаю приложения для своих TicWatch. Первый выпуск: часы моргнули. Потом появились мышь на запястье, капля, которая напоминает пить воду, таймер, ради которого не надо брать телефон, ответы ИИ-агентам с часов, Doom, терменвокс, металлоискатель и измеритель силы удара. Потом я дошёл до самого корня — [получил рут на самих часах](https://github.com/iachimciucprojects-netizen/TicWatch-Pro5-Root), с полным пошаговым гайдом вплоть до пайки дата-кабеля. Самое новое: [Паровозик и Автобус](https://github.com/iachimciucprojects-netizen/Paravozik) — игра для сына, и [Датчики](https://github.com/iachimciucprojects-netizen/WristSensors) — живой дашборд всех сенсоров часов.
 
 ## Вклад в открытый код
 
