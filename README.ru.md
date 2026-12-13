@@ -1,7 +1,7 @@
 <p align="center"><a href="https://github.com/iachimciucprojects-netizen">English</a> · <strong>Русский</strong></p>
 
 <p align="center">
-  <img src="assets/wear-os-profile-9.svg" width="960" alt="Девять открытых приложений для Wear OS: WristEyes, Air Move, DropBuddy, FocusBuddy, AgentBuddy, WristDoom, WristTheremin, WristScanner и WristPunch.">
+  <img src="assets/wear-os-profile-12.svg" width="960" alt="Двенадцать открытых проектов для Wear OS: WristEyes, Air Move, DropBuddy, FocusBuddy, AgentBuddy, WristDoom, WristTheremin, WristScanner, WristPunch, рут TicWatch Pro 5, KidsRide и WristSensors.">
 </p>
 
 <p align="center">

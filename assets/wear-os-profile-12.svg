@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
-<title id="title">WristEyes · Air Move · DropBuddy · FocusBuddy · AgentBuddy · WristDoom · WristTheremin · WristScanner · WristPunch · Wear OS / Open Source</title>
-<desc id="desc">Nine open-source Wear OS apps: glossy eyes that talk back, a wrist air mouse, a water drop that reminds you to drink, a pomodoro timer, agent permission prompts on the wrist, Doom on a round watch, a theremin played by moving your arm, a metal detector, and a punch meter.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="450" viewBox="0 0 960 450" role="img" aria-labelledby="title desc">
+<title id="title">WristEyes · Air Move · DropBuddy · FocusBuddy · AgentBuddy · WristDoom · WristTheremin · WristScanner · WristPunch · TicWatch Pro 5 Root · KidsRide · WristSensors · Wear OS / Open Source</title>
+<desc id="desc">Twelve open-source Wear OS projects: glossy eyes that talk back, a wrist air mouse, a water drop that reminds you to drink, a pomodoro timer, agent permission prompts on the wrist, Doom on a round watch, a theremin played by moving your arm, a metal detector, a punch meter, a full root guide for the watch, a train-and-bus game for a child, and a live sensor dashboard.</desc>
 <defs>
   <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1b1d16"/><stop offset=".55" stop-color="#121410"/><stop offset="1" stop-color="#0a0b08"/></linearGradient>
   <linearGradient id="rim" x2="1" y2="1"><stop stop-color="#8f9578"/><stop offset=".48" stop-color="#4a503e"/><stop offset="1" stop-color="#1a1c14"/></linearGradient>
@@ -10,11 +10,11 @@
   <linearGradient id="lid" x2="0" y2="1"><stop stop-color="#0c0c08" stop-opacity=".35"/><stop offset=".4" stop-color="#0c0c08" stop-opacity="0"/></linearGradient>
   <linearGradient id="water" x2="0" y2="1"><stop stop-color="#78c4fa"/><stop offset="1" stop-color="#1c4ea8"/></linearGradient>
   <linearGradient id="mouse" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset=".6" stop-color="#e3e6ec"/><stop offset="1" stop-color="#b9bfca"/></linearGradient>
-  <clipPath id="card"><rect x="1" y="1" width="958" height="358" rx="18"/></clipPath>
+  <clipPath id="card"><rect x="1" y="1" width="958" height="448" rx="18"/></clipPath>
 </defs>
-<rect x="1" y="1" width="958" height="358" rx="18" fill="url(#bg)" stroke="#4a503e" stroke-width="2"/>
+<rect x="1" y="1" width="958" height="448" rx="18" fill="url(#bg)" stroke="#4a503e" stroke-width="2"/>
 <g clip-path="url(#card)">
-  <path d="M530 0H960V360H530Z" fill="url(#grid)"/>
+  <path d="M530 0H960V450H530Z" fill="url(#grid)"/>
 </g>
   <g transform="translate(615,58) scale(0.5) translate(-612,-140)">
     <rect x="669" y="129" width="9" height="22" rx="3.5" fill="#4a503e" stroke="#8f9578"/>
@@ -127,18 +127,52 @@
     <text x="1000" y="150" text-anchor="middle" fill="#e8a54b" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="26" font-weight="700">34</text>
     <text x="1000" y="162" text-anchor="middle" fill="#a3ad85" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="7.5">км/ч</text>
   </g>
-<g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"><text x="615" y="103" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">WristEyes</text><text x="615" y="118" text-anchor="middle" fill="#a3ad85" font-size="11.5">eyes</text><text x="745" y="103" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">Air Move</text><text x="745" y="118" text-anchor="middle" fill="#a3ad85" font-size="11.5">mouse</text><text x="875" y="103" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">DropBuddy</text><text x="875" y="118" text-anchor="middle" fill="#a3ad85" font-size="11.5">water</text><text x="615" y="207" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">FocusBuddy</text><text x="615" y="222" text-anchor="middle" fill="#a3ad85" font-size="11.5">focus</text><text x="745" y="207" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">AgentBuddy</text><text x="745" y="222" text-anchor="middle" fill="#a3ad85" font-size="11.5">agents</text><text x="875" y="207" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">WristDoom</text><text x="875" y="222" text-anchor="middle" fill="#a3ad85" font-size="11.5">doom</text><text x="615" y="311" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">WristTheremin</text><text x="615" y="326" text-anchor="middle" fill="#a3ad85" font-size="11.5">music</text><text x="745" y="311" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">WristScanner</text><text x="745" y="326" text-anchor="middle" fill="#a3ad85" font-size="11.5">metal</text><text x="875" y="311" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">WristPunch</text><text x="875" y="326" text-anchor="middle" fill="#a3ad85" font-size="11.5">punch</text></g>
+  <g transform="translate(615,370) scale(0.5) translate(-1000,-140)">
+    <rect x="1057" y="129" width="9" height="22" rx="3.5" fill="#4a503e" stroke="#8f9578"/>
+    <circle cx="1000" cy="140" r="62" fill="url(#rim)" stroke="#8f9578" stroke-width="1.2"/>
+    <circle cx="1000" cy="140" r="54" fill="#000000" stroke="#a3ad85"/>
+    <path d="M990,142 v-13 a10,10 0 0 1 20,-1" fill="none" stroke="#cfd3db" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="983" y="141" width="34" height="30" rx="5" fill="#e8a54b" stroke="#1a1c14" stroke-width="1.5"/>
+    <circle cx="1000" cy="153" r="3.6" fill="#1a1c14"/>
+    <rect x="998.4" y="153" width="3.2" height="8" fill="#1a1c14"/>
+  </g>
+  <g transform="translate(745,370) scale(0.5) translate(-1000,-140)">
+    <rect x="1057" y="129" width="9" height="22" rx="3.5" fill="#4a503e" stroke="#8f9578"/>
+    <circle cx="1000" cy="140" r="62" fill="url(#rim)" stroke="#8f9578" stroke-width="1.2"/>
+    <circle cx="1000" cy="140" r="54" fill="#000000" stroke="#a3ad85"/>
+    <circle cx="982" cy="120" r="3.5" fill="#c9cdb5" fill-opacity=".55"/>
+    <circle cx="987" cy="113" r="4.5" fill="#c9cdb5" fill-opacity=".4"/>
+    <rect x="978" y="129" width="7" height="12" rx="2" fill="#343a28"/>
+    <rect x="972" y="139" width="40" height="18" rx="5" fill="#e2543c" stroke="#1a1c14" stroke-width="1.2"/>
+    <rect x="1006" y="127" width="15" height="18" rx="3" fill="#e2543c" stroke="#1a1c14" stroke-width="1.2"/>
+    <rect x="1009" y="131" width="9" height="7" rx="1.5" fill="#78c4fa"/>
+    <circle cx="982" cy="160" r="6" fill="#1a1c14" stroke="#8f9578" stroke-width="1.5"/><circle cx="982" cy="160" r="2" fill="#e8a54b"/>
+    <circle cx="1000" cy="160" r="6" fill="#1a1c14" stroke="#8f9578" stroke-width="1.5"/><circle cx="1000" cy="160" r="2" fill="#e8a54b"/>
+    <circle cx="1013" cy="160" r="5" fill="#1a1c14" stroke="#8f9578" stroke-width="1.5"/><circle cx="1013" cy="160" r="1.8" fill="#e8a54b"/>
+    <path d="M966,168 H1034" stroke="#4a503e" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(875,370) scale(0.5) translate(-1000,-140)">
+    <rect x="1057" y="129" width="9" height="22" rx="3.5" fill="#4a503e" stroke="#8f9578"/>
+    <circle cx="1000" cy="140" r="62" fill="url(#rim)" stroke="#8f9578" stroke-width="1.2"/>
+    <circle cx="1000" cy="140" r="54" fill="#000000" stroke="#a3ad85"/>
+    <path d="M962,140 H1038 M1000,112 V168" stroke="#a3ad85" stroke-opacity=".18" stroke-width="1"/>
+    <path d="M962,142 H982 L986,142 L989,124 L993,160 L997,142 H1012 L1016,131 L1020,142 H1038" fill="none" stroke="#e8a54b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="1038" cy="142" r="2.6" fill="#eeebdd"/>
+    <circle cx="988" cy="163" r="2.6" fill="#78c4fa"/><circle cx="1000" cy="163" r="2.6" fill="#e8a54b"/><circle cx="1012" cy="163" r="2.6" fill="#929c70"/>
+  </g>
+<g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"><text x="615" y="103" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">WristEyes</text><text x="615" y="118" text-anchor="middle" fill="#a3ad85" font-size="11.5">eyes</text><text x="745" y="103" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">Air Move</text><text x="745" y="118" text-anchor="middle" fill="#a3ad85" font-size="11.5">mouse</text><text x="875" y="103" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">DropBuddy</text><text x="875" y="118" text-anchor="middle" fill="#a3ad85" font-size="11.5">water</text><text x="615" y="207" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">FocusBuddy</text><text x="615" y="222" text-anchor="middle" fill="#a3ad85" font-size="11.5">focus</text><text x="745" y="207" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">AgentBuddy</text><text x="745" y="222" text-anchor="middle" fill="#a3ad85" font-size="11.5">agents</text><text x="875" y="207" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">WristDoom</text><text x="875" y="222" text-anchor="middle" fill="#a3ad85" font-size="11.5">doom</text><text x="615" y="311" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">WristTheremin</text><text x="615" y="326" text-anchor="middle" fill="#a3ad85" font-size="11.5">music</text><text x="745" y="311" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">WristScanner</text><text x="745" y="326" text-anchor="middle" fill="#a3ad85" font-size="11.5">metal</text><text x="875" y="311" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">WristPunch</text><text x="875" y="326" text-anchor="middle" fill="#a3ad85" font-size="11.5">punch</text><text x="615" y="415" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">Root</text><text x="615" y="430" text-anchor="middle" fill="#a3ad85" font-size="11.5">unlock</text><text x="745" y="415" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">KidsRide</text><text x="745" y="430" text-anchor="middle" fill="#a3ad85" font-size="11.5">trains</text><text x="875" y="415" text-anchor="middle" fill="#eeebdd" font-size="12" font-weight="700">Sensors</text><text x="875" y="430" text-anchor="middle" fill="#a3ad85" font-size="11.5">live</text></g>
 <rect x="41" y="31" width="200" height="29" rx="14.5" fill="#23261d" stroke="#4a503e"/>
 <circle cx="58" cy="45.5" r="3.4" fill="#e8a54b"/>
 <text x="72" y="50" fill="#eeebdd" font-family="monospace" font-size="12" font-weight="700" letter-spacing=".75">WEAR OS / OPEN SOURCE</text>
 <g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
-  <text x="40" y="104" fill="#f6f3e8" font-size="31" font-weight="700">Eyes. Mouse. Water.</text>
-  <text x="40" y="143" fill="#f6f3e8" font-size="31" font-weight="700">Focus. Agents. Doom.</text>
-  <text x="40" y="182" fill="#f6f3e8" font-size="31" font-weight="700">Music. Metal. Punch.</text>
-  <text x="42" y="222" fill="#eeebdd" font-size="22">Nine ways to put your watch to work.</text>
-  <text x="42" y="258" fill="#f6f3e8" font-size="15" font-weight="700">Open source, built and tested on a TicWatch Pro 5.</text>
-  <text x="42" y="286" fill="#c9cdb5" font-size="15">WristEyes · Air Move · DropBuddy</text>
-  <text x="42" y="308" fill="#c9cdb5" font-size="15">FocusBuddy · AgentBuddy · WristDoom</text>
-  <text x="42" y="330" fill="#c9cdb5" font-size="15">WristTheremin · WristScanner · WristPunch</text>
+  <text x="40" y="100" fill="#f6f3e8" font-size="30" font-weight="700">Eyes. Mouse. Water.</text>
+  <text x="40" y="137" fill="#f6f3e8" font-size="30" font-weight="700">Focus. Agents. Doom.</text>
+  <text x="40" y="174" fill="#f6f3e8" font-size="30" font-weight="700">Music. Metal. Punch.</text>
+  <text x="40" y="211" fill="#f6f3e8" font-size="30" font-weight="700">Root. Trains. Sensors.</text>
+  <text x="42" y="251" fill="#eeebdd" font-size="22">Twelve ways to put your watch to work.</text>
+  <text x="42" y="287" fill="#f6f3e8" font-size="15" font-weight="700">Open source, built and tested on a TicWatch Pro 5.</text>
+  <text x="42" y="315" fill="#c9cdb5" font-size="14">WristEyes · Air Move · DropBuddy · FocusBuddy</text>
+  <text x="42" y="337" fill="#c9cdb5" font-size="14">AgentBuddy · WristDoom · WristTheremin · WristScanner</text>
+  <text x="42" y="359" fill="#c9cdb5" font-size="14">WristPunch · TicWatch Root · KidsRide · WristSensors</text>
 </g>
 </svg>
